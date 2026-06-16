@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/lr8gis/static/css/main.7f4dc822.css",
+    "main.js": "/lr8gis/static/js/main.d23e7263.js",
+    "index.html": "/lr8gis/index.html",
+    "main.7f4dc822.css.map": "/lr8gis/static/css/main.7f4dc822.css.map",
+    "main.d23e7263.js.map": "/lr8gis/static/js/main.d23e7263.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7f4dc822.css",
+    "static/js/main.d23e7263.js"
+  ]
+}
