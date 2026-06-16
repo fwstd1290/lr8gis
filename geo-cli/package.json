@@ -1,0 +1,24 @@
+{
+  "name": "geo-cli",
+  "version": "1.0.0",
+  "description": "Консольное приложение для демонстрации гео-API и генерации карты пробежки",
+  "main": "dist/cli.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "demo": "npm run build && node dist/demo.js",
+    "run-map": "npm run build && node dist/cli.js run-map"
+  },
+  "dependencies": {
+    "@turf/bbox": "^7.2.0",
+    "commander": "^12.1.0",
+    "ngeohash": "^0.6.3",
+    "sharp": "^0.33.5"
+  },
+  "devDependencies": {
+    "@types/geojson": "^7946.0.14",
+    "@types/ngeohash": "^0.6.8",
+    "@types/node": "^20.17.10",
+    "typescript": "^5.7.2"
+  }
+}
